@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Englino</title>
+  <style>
+    :root {
+      --bg: #0b1120;
+      --surface: #121a2b;
+      --surface-2: #1b263d;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --line: #23314d;
+      --ok: #22c55e;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 20px 14px 48px;
+    }
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    .hero {
+      background: linear-gradient(135deg, #1b2750 0%, #273469 55%, #0284c7 100%);
+      border-radius: 22px;
+      padding: 24px 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 14px 34px rgba(0, 0, 0, 0.35);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+    .hero h1 { font-size: 1.5rem; font-weight: 900; margin-bottom: 4px; }
+    .hero p { font-size: 0.88rem; color: #e0f2fe; }
+    .lang-btn {
+      background: rgba(255, 255, 255, 0.16);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 999px;
+      padding: 8px 16px;
+      font-size: 0.86rem;
+      font-weight: 800;
+      cursor: pointer;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 20px 18px;
+      margin-bottom: 14px;
+    }
+    .card h2 {
+      font-size: 1.08rem;
+      font-weight: 900;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+    .card p, .card li {
+      font-size: 0.93rem;
+      color: #e2e8f0;
+      margin-bottom: 8px;
+    }
+    .card ul {
+      padding-inline-start: 20px;
+    }
+    .badge-ok {
+      display: inline-block;
+      background: rgba(34, 197, 94, 0.16);
+      color: #4ade80;
+      border: 1px solid rgba(34, 197, 94, 0.35);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+    .contact-box {
+      background: var(--surface-2);
+      border: 1px dashed var(--accent);
+      border-radius: 14px;
+      padding: 12px 14px;
+      font-weight: 700;
+    }
+    .footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.82rem;
+      margin-top: 22px;
+    }
+    [data-lang="ar"] { display: none; }
+    html[lang="ar"] [data-lang="ar"] { display: block; }
+    html[lang="ar"] [data-lang="en"] { display: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div>
+        <h1 data-lang="en">🛡️ Englino — Privacy Policy</h1>
+        <p data-lang="en">Effective Date: December 1, 2026 • Developer: Essaady</p>
+        <h1 data-lang="ar">🛡️ سياسة الخصوصية — تطبيق Englino</h1>
+        <p data-lang="ar">تاريخ التحديث: 1 ديسمبر 2026 • المطوّر: Essaady</p>
+      </div>
+      <button type="button" id="toggle-lang" class="lang-btn">🇲🇦 العربية</button>
+    </header>
+
+    <!-- ENGLISH VERSION -->
+    <main data-lang="en">
+      <section class="card">
+        <span class="badge-ok">✓ 100% Local Storage • No Account Required</span>
+        <h2>1. Overview & Data We Collect</h2>
+        <p><strong>Englino</strong> respects your privacy. You can use the entire app without creating an account, logging in, or sharing personal information with us.</p>
+        <p>We do <strong>not</strong> collect, transmit, rent, or sell your personal data to any external server or third party. All learning progress—including your display name, chosen avatar, daily study goals, streak history, mastered vocabulary, custom words, and story bookmarks—is stored <strong>exclusively on your device</strong>.</p>
+      </section>
+
+      <section class="card">
+        <h2>2. Device Permissions & Why We Request Them</h2>
+        <ul>
+          <li><strong>Microphone (RECORD_AUDIO):</strong> Used strictly when you tap the microphone button inside the Speaking Lab or Lesson Pronunciation Practice to check your English pronunciation. Speech audio is processed transiently by your device's built-in Android Speech Recognition service and is never saved or uploaded to our servers.</li>
+          <li><strong>Notifications (POST_NOTIFICATIONS):</strong> Used solely if you choose to enable Daily Study Reminders during onboarding or in Settings. Reminders are scheduled locally on your device to help protect your daily streak, and you can turn them off at any time.</li>
+          <li><strong>Photos / Media (Optional):</strong> Accessed only if you explicitly pick a profile picture, add a photo to a custom flashcard, or save your graduation certificate to your gallery. Selected images stay locally on your device.</li>
+          <li><strong>Internet Access (Optional):</strong> Englino works primarily offline. Internet access is only used if you voluntarily enable the optional Cloud Voice fallback inside Voice Studio.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>3. Backup & Data Deletion</h2>
+        <p>You are in full control of your data at all times:</p>
+        <ul>
+          <li>You can export or restore your local progress manually using the Backup feature inside Settings.</li>
+          <li>To permanently delete all Englino data, simply clear the app's storage in your Android device settings or uninstall the app.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>4. Children's Privacy</h2>
+        <p>Englino is an educational language-learning app safe for learners of all ages. Because we do not collect or transmit personal data to servers, no personal information from children is stored by us.</p>
+      </section>
+
+      <section class="card">
+        <h2>5. Changes & Contact Us</h2>
+        <p>We may update this Privacy Policy from time to time if new features are added. Any updates will be published on this page with an updated effective date.</p>
+        <div class="contact-box">
+          Developer: <strong>Essaady</strong><br/>Support Email: <a href="mailto:med499429@gmail.com" style="color:#38bdf8;">med499429@gmail.com</a>
+        </div>
+      </section>
+    </main>
+
+    <!-- ARABIC VERSION -->
+    <main data-lang="ar">
+      <section class="card">
+        <span class="badge-ok">✓ تخزين محلي 100% • بدون تسجيل حساب</span>
+        <h2>1. نظرة عامة والبيانات التي نجمعها</h2>
+        <p>يحترم تطبيق <strong>Englino</strong> خصوصيتك بالكامل. يمكنك استخدام جميع دروس وقصص وألعاب التطبيق دون إنشاء حساب أو مشاركة أي بيانات شخصية معنا.</p>
+        <p>نحن <strong>لا نجمع</strong> ولا نرسل ولا نبيع أي بيانات شخصية إلى خوادم خارجية أو أطراف ثالثة. يتم حفظ جميع بيانات تعلّمك—بما فيها الاسم المختار، الأفاتار، الأهداف اليومية، السلسلة (Streak)، الكلمات المتقنة، القاموس الخاص، وتقدّم القصص—<strong>محلياً على جهازك فقط</strong>.</p>
+      </section>
+
+      <section class="card">
+        <h2>2. أذونات الجهاز وسبب استخدامها</h2>
+        <ul>
+          <li><strong>الميكروفون (RECORD_AUDIO):</strong> يُستخدم فقط عندما تضغط بنفسك على زر الميكروفون داخل «مختبر التحدّث» أو «التدريب على النطق» لتقييم نطقك للإنجليزية. تتم معالجة الصوت لحظياً عبر خدمة التعرّف على الكلام في نظام أندرويد ولا يتم تسجيله أو رفعه لأي خادم خاص بنا.</li>
+          <li><strong>الإشعارات (POST_NOTIFICATIONS):</strong> تُستخدم فقط إذا اخترت تفعيل «التذكير اليومي» أثناء إعداد برنامجك أو من الإعدادات لتذكيرك بموعد التعلّم وحماية سلسلتك، وتُجدول محلياً على هاتفك ويمكنك إيقافها في أي وقت.</li>
+          <li><strong>الصور والمعرض (اختياري):</strong> لا نصل للصور إلا إذا اخترت بنفسك رفع صورة شخصية للبروفيل أو صورة لكلمة في قاموسك أو حفظ شهادة الإنجاز في معرض هاتفك، وتبقى الصور محلية بالكامل.</li>
+          <li><strong>الاتصال بالإنترنت (اختياري):</strong> يعمل Englino أساساً بدون إنترنت، ويُستخدم الإنترنت فقط إذا فعّلت خيار الصوت السحابي البديل داخل استوديو الأصوات.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>3. النسخ الاحتياطي وحذف البيانات</h2>
+        <ul>
+          <li>يمكنك تصدير أو استرجاع تقدمك يدوياً في أي وقت من قائمة الإعدادات.</li>
+          <li>لحذف جميع بيانات Englino نهائياً، يكفي مسح بيانات التطبيق من إعدادات هاتفك أو إلغاء تثبيت التطبيق.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>4. خصوصية الأطفال</h2>
+        <p>تطبيق Englino تطبيق تعليمي آمن لجميع الأعمار، وبما أننا لا نجمع أو نخزّن أي بيانات شخصية على خوادم خارجية، فلا توجد أي بيانات شخصية للأطفال محفوظة لدينا.</p>
+      </section>
+
+      <section class="card">
+        <h2>5. التحديثات والتواصل معنا</h2>
+        <p>قد نقوم بتحديث سياسة الخصوصية هذه عند إضافة ميزات جديدة، وسيتم نشر أي تحديث في هذه الصفحة مع تاريخ سريانه.</p>
+        <div class="contact-box">
+          المطوّر: <strong>Essaady</strong><br/>بريد الدعم والتواصل: <a href="mailto:med499429@gmail.com" style="color:#38bdf8;" dir="ltr">med499429@gmail.com</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">© 2026 Englino by Essaady • All Rights Reserved</footer>
+  </div>
+
+  <script>
+    const btn = document.getElementById('toggle-lang');
+    btn.addEventListener('click', () => {
+      const isAr = document.documentElement.lang === 'ar';
+      document.documentElement.lang = isAr ? 'en' : 'ar';
+      document.documentElement.dir = isAr ? 'ltr' : 'rtl';
+      btn.textContent = isAr ? '🇲🇦 العربية' : '🇬🇧 English';
+    });
+  </script>
+</body>
+</html>
